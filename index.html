@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>光明科学城园区企业法税服务</title>
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
+<style>
+:root{--ink:#0F1F3A;--ink2:#3B4A60;--muted:#566479;--blue:#2F5BEA;--blue-dk:#1E3FB0;--tint:#EEF2FD;--bg:#F4F6F9;--card:#FFFFFF;--line:#DCE2EA;--field:#C3CCD9;--mist:#9EABC0;--soft:#C9D3E3;--amber:#F2B544;--amber-t:#8A5A0B;
+--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+--num:"DIN Alternate","Helvetica Neue",Arial,var(--sans);}
+*{box-sizing:border-box}
+html{background:#E3E8EF;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7}
+p{text-wrap:pretty}
+p,h1,h2,h3{margin:0}
+a{color:var(--blue)}
+button,input,textarea{font:inherit}
+.app{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 40px rgba(15,31,58,.10)}
+.js .view{display:none}.js .view.on{display:block}
+.ruler{background-color:var(--ink);background-image:repeating-linear-gradient(90deg,rgba(246,248,251,.5) 0 1px,transparent 1px 50px),repeating-linear-gradient(90deg,rgba(246,248,251,.22) 0 1px,transparent 1px 10px);background-size:100% 16px,100% 8px;background-repeat:no-repeat;background-position:left bottom,left bottom;color:#F6F8FB}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn.pri{background:var(--blue);color:#fff;font-weight:700}
+.btn.ghost-l{border:1px solid rgba(246,248,251,.45);color:#F6F8FB;background:transparent}
+.btn.line{border:1px solid var(--ink);color:var(--ink);background:transparent;font-weight:500}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,.chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+/* hero */
+.hero{padding:18px 20px 46px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:500;letter-spacing:1px}
+.mark{width:26px;height:26px;border:1.5px solid #F6F8FB;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;letter-spacing:0}
+.toplink{color:#F6F8FB;font-size:13px;text-decoration:none;border-bottom:1px solid rgba(246,248,251,.5);padding:10px 0}
+.hero h1{margin-top:34px;font-size:32px;font-weight:900;line-height:1.32;letter-spacing:1px}
+.hero .sub{margin-top:16px;color:var(--soft)}
+.cta2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.who{margin-top:16px;font-size:13px;color:var(--mist)}
+/* sections */
+.sec{padding:34px 20px 30px}
+.sec.w{background:var(--card)}
+.sec h2{font-size:22px;font-weight:900;letter-spacing:.5px}
+.lead{margin-top:6px;font-size:14px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;background:var(--tint);color:var(--blue-dk)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+/* stages */
+.stages{position:relative;margin-top:22px;display:flex;flex-direction:column;gap:22px}
+.stages:before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:1px;background:var(--ink)}
+.stage{display:grid;grid-template-columns:36px 1fr;gap:14px;position:relative}
+.no{width:36px;height:36px;border:1.5px solid var(--ink);background:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--num);font-weight:700;font-size:17px}
+.stage:first-child .no{background:var(--ink);color:#fff}
+.stage h3{font-size:17px;line-height:36px}
+.stage p{font-size:14px;color:var(--ink2)}
+/* list */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.box{background:var(--card);padding:14px 14px 15px;border-top:3px solid var(--ink)}
+.box h3{font-size:16px}
+.box p{margin-top:6px;font-size:13px;color:var(--ink2);line-height:1.85}
+.box.wide{grid-column:1/-1;display:grid;grid-template-columns:96px 1fr;gap:10px}
+.box.wide p{margin-top:0}
+/* ways */
+.way{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.way:last-child{border-bottom:0}
+.ic{width:40px;height:40px;background:var(--tint);color:var(--blue-dk);display:flex;align-items:center;justify-content:center}
+.way h3{font-size:16px}
+.way p{font-size:14px;color:var(--ink2)}
+.way .fit{font-size:12px;color:var(--muted);margin-top:2px}
+/* events */
+.evhead{display:flex;justify-content:space-between;align-items:baseline}
+.evhead span{font-size:13px;color:var(--muted)}
+.feat{margin-top:16px;background:var(--ink);color:#F6F8FB;display:grid;grid-template-columns:78px 1fr}
+.date{border-right:1px solid rgba(246,248,251,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 0}
+.date small{font-size:12px;color:var(--mist)}.date b{font-size:18px}
+.feat .bd{padding:16px 16px 18px}
+.status{display:flex;align-items:center;gap:6px;font-size:12px;color:#F2C66E}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.feat h3{margin-top:6px;font-size:18px;line-height:1.45}
+.feat .meta{margin-top:6px;font-size:13px;color:var(--soft)}
+.feat .btn{display:inline-flex;min-height:40px;margin-top:10px;background:#F6F8FB;color:var(--ink);font-size:14px;font-weight:700}
+.series{margin-top:10px;background:var(--card)}
+.series div{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:13px 14px;border-bottom:1px solid var(--line)}
+.series div:last-child{border-bottom:0}
+.series small{font-family:var(--num);font-size:13px;color:var(--muted)}
+.series em{font-style:normal;font-size:12px;color:var(--amber-t)}
+.note{margin-top:10px;font-size:13px;color:var(--muted)}
+/* flow */
+.flow{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.flow div{background:#fff;padding:14px}
+.flow b{display:block;font-family:var(--num);font-size:26px;font-weight:700;color:var(--blue);line-height:1.2}
+.flow h3{margin-top:6px;font-size:15px}
+.flow p{font-size:13px;color:var(--ink2)}
+/* tips */
+.tips{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.tip{background:#fff;padding:16px}
+.tip h3{font-size:16px}
+.tip p{margin-top:6px;font-size:14px;color:var(--ink2)}
+.small{margin-top:10px;font-size:12px;color:var(--muted)}
+/* faq */
+.faq{margin-top:10px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;font-size:15px;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{font-style:normal;font-size:22px;font-weight:400;color:var(--blue);transition:transform .2s}
+.faq details[open] summary i{transform:rotate(45deg)}
+.faq details p{padding-bottom:14px;font-size:14px;color:var(--ink2)}
+/* footer */
+.foot{padding:32px 20px 30px}
+.foot h2{font-size:22px;font-weight:900}
+.foot .k{margin-top:14px;font-size:13px;color:var(--mist)}
+.foot .org{font-size:17px;font-weight:700}
+.kv{margin-top:14px;display:grid;grid-template-columns:70px 1fr;row-gap:8px;font-size:14px}
+.kv span:nth-child(odd){color:var(--mist)}
+.disc{margin-top:22px;padding-top:16px;border-top:1px solid rgba(246,248,251,.18);font-size:12px;color:var(--mist);line-height:1.75}
+/* sub pages */
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr 56px;align-items:center;height:52px}
+.bar a{display:flex;align-items:center;justify-content:center;height:52px;color:var(--ink)}
+.bar p{text-align:center;font-size:16px;font-weight:700}
+.subhero{padding:22px 20px 32px}
+.subhero h1{font-size:24px;font-weight:900;line-height:1.4}
+.subhero p{margin-top:8px;font-size:14px;color:var(--soft)}
+.form{padding:22px 20px 30px;display:flex;flex-direction:column;gap:18px}
+.form h2{font-size:18px;font-weight:900}
+.lab{font-size:15px;font-weight:700}
+.lab small{font-weight:400;color:var(--muted);font-size:13px;margin-left:4px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.chip{min-height:44px;padding:0 4px;font-size:14px;background:#fff;color:var(--ink);border:1px solid var(--field);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.no-js .chip{display:none}
+.no-js .chips:after{content:"请在问题描述中写明问题类型和希望的方式";grid-column:1/-1;font-size:13px;color:var(--muted)}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.f input,.f textarea{border:1px solid var(--field);background:#fff;color:var(--ink);font-size:15px;padding:0 12px;min-width:0}
+.f input{height:48px}
+.f textarea{padding:10px 12px;line-height:1.6;resize:vertical}
+.f input:focus,.f textarea:focus{outline:2px solid var(--blue);outline-offset:-1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.agree{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:13px;color:var(--ink2);cursor:pointer}
+.agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--blue)}
+.err{font-size:13px;color:#9A3B1B;margin-top:-8px}
+.stepper{display:grid;grid-template-columns:44px 52px 44px;align-items:center;border:1px solid var(--field);background:#fff}
+.stepper button{height:44px;border:0;background:transparent;font-size:20px;color:var(--ink);cursor:pointer}
+.stepper span{text-align:center;font-family:var(--num);font-weight:700;font-size:16px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.done{padding:30px 20px 34px;text-align:center}
+.okmark{width:64px;height:64px;margin:0 auto;border:2px solid var(--blue);display:flex;align-items:center;justify-content:center;color:var(--blue)}
+.done h2{margin-top:16px;font-size:22px;font-weight:900}
+.done .msg{margin-top:8px;font-size:14px;color:var(--ink2)}
+.sheet{margin-top:18px;width:100%;height:190px;border:1px solid var(--field);background:#fff;padding:12px;font-size:14px;line-height:1.7;color:var(--ink);resize:none}
+.done .two{margin-top:12px}
+.toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:14px;padding:8px 16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.list{margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--ink2)}
+.list div{display:grid;grid-template-columns:14px 1fr;gap:8px}
+.list div:before{content:"";width:6px;height:6px;background:var(--blue);margin-top:9px;transform:rotate(45deg)}
+.subinfo{margin-top:16px;display:grid;grid-template-columns:44px 1fr;row-gap:6px;font-size:14px}
+.subinfo span:nth-child(odd){color:var(--mist)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.toplink,.cta2,.bar{display:none}.app{box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="app">
+
+<!-- 首页 -->
+<main class="view on" id="home">
+<header class="hero ruler">
+  <div class="top">
+    <div class="brand"><span class="mark">光</span>光明科学城园区企业服务</div>
+    <a class="toplink" href="#ask">提交问题</a>
+  </div>
+  <h1>企业的法税问题<br>在园区就能找到人</h1>
+  <p class="sub">股权、人才、出海、融资、财税，园区组织执业律师团队，以活动、答疑和坐诊就近支持企业。</p>
+  <div class="cta2"><a class="btn pri" href="#ask">提交我的问题</a><a class="btn ghost-l" href="#join">报名近期活动</a></div>
+  <p class="who">服务对象：光明科学城园区入驻企业</p>
+</header>
+
+<section class="sec w">
+  <h2>按成长阶段找服务</h2>
+  <p class="lead">不确定该问什么？先看看企业现在走到哪一步。</p>
+  <div class="stages">
+    <div class="stage"><span class="no">1</span><div><h3>初创起步</h3><p>合伙人之间股权怎么分？股东协议和章程怎么定？注册资本认缴多少合适？</p><div class="tags"><span class="tag">股权架构</span><span class="tag">股东协议</span><span class="tag">出资安排</span></div></div></div>
+    <div class="stage"><span class="no">2</span><div><h3>团队扩张</h3><p>核心员工怎么激励？劳动合同和竞业限制怎么签？员工的研发成果归谁？</p><div class="tags"><span class="tag">股权激励</span><span class="tag">劳动用工</span><span class="tag">商业秘密</span></div></div></div>
+    <div class="stage"><span class="no">3</span><div><h3>融资发展</h3><p>投资协议重点看哪些条款？对赌怎么谈？融资前财务和税务要规范什么？</p><div class="tags"><span class="tag">投融资</span><span class="tag">对赌协议</span><span class="tag">财税规范</span></div></div></div>
+    <div class="stage"><span class="no">4</span><div><h3>走向海外</h3><p>出海先做哪一步？境外主体怎么搭？商标和专利如何提前布局？</p><div class="tags"><span class="tag">出海路径</span><span class="tag">境外主体</span><span class="tag">知识产权</span></div></div></div>
+  </div>
+  <a class="btn line" href="#ask" style="margin-top:24px">把我的问题告诉园区</a>
+</section>
+
+<section class="sec">
+  <h2>服务清单</h2>
+  <p class="lead">五类常见问题，可对接的服务一览</p>
+  <div class="grid2">
+    <div class="box"><h3>股权</h3><p>股权架构设计<br>股权结构调整<br>股权激励方案<br>持股平台搭建</p></div>
+    <div class="box"><h3>人才与技术</h3><p>劳动合同体系<br>竞业限制安排<br>商业秘密保护<br>职务成果归属</p></div>
+    <div class="box"><h3>出海与知识产权</h3><p>出海路径规划<br>境外主体设立<br>知识产权布局<br>侵权风险应对</p></div>
+    <div class="box"><h3>投融资</h3><p>分阶段融资准备<br>投资协议审查<br>对赌条款谈判<br>融资文件把关</p></div>
+    <div class="box wide"><h3>财税合规</h3><p>股权激励涉税处理、融资前财税规范、税收优惠合规适用，法律与税务后果一并考虑</p></div>
+  </div>
+</section>
+
+<section class="sec w">
+  <h2>五种服务方式</h2>
+  <p class="lead">园区组织、律师支持，按需选择</p>
+  <div style="margin-top:14px">
+    <div class="way"><span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><h3>主题活动</h3><p>园区定期举办系列分享，结合企业真实场景讲解</p><p class="fit">适合想系统了解某个主题的企业</p></div></div>
+    <div class="way"><span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><div><h3>活动现场答疑</h3><p>园区路演、对接会等活动中设法税答疑环节</p><p class="fit">适合参加园区活动时顺便问一问</p></div></div>
+    <div class="way"><span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><div><h3>线上答疑</h3><p>企业提交问题，园区安排律师定期解答</p><p class="fit">适合问题明确、想先听听方向</p></div></div>
+    <div class="way"><span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><div><h3>园区坐诊</h3><p>固定时段律师驻园，一对一面谈</p><p class="fit">适合需要结合材料当面沟通</p></div></div>
+    <div class="way"><span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 4V2.5h6V4M9 13l2 2 4-4"/></svg></span><div><h3>入驻法税体检</h3><p>简短问卷加一次面谈，梳理股权、合同、用工、财税的基础问题</p><p class="fit">适合刚入驻园区的企业</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="events">
+  <div class="evhead"><h2>近期活动</h2><span>时间确定后更新</span></div>
+  <article class="feat">
+    <div class="date"><small>日期</small><b>待定</b></div>
+    <div class="bd">
+      <p class="status"><span class="dot"></span>首场 · 筹备中</p>
+      <h3>科技企业股权架构与股权激励</h3>
+      <p class="meta">园区内活动场地，具体时间地点另行通知</p>
+      <a class="btn" href="#join">预约报名</a>
+    </div>
+  </article>
+  <div class="series">
+    <div><small>第2期</small><span>融资与对赌协议</span><em>筹备中</em></div>
+    <div><small>第3期</small><span>出海路径与知识产权保护</span><em>筹备中</em></div>
+    <div><small>第4期</small><span>劳动用工与商业秘密保护</span><em>筹备中</em></div>
+    <div><small>第5期</small><span>科技企业财税合规要点</span><em>筹备中</em></div>
+  </div>
+  <p class="note">想听的主题没有列出来？提交问题时告诉园区，会纳入后续安排。</p>
+</section>
+
+<section class="sec w">
+  <h2>服务流程</h2>
+  <div class="flow">
+    <div><b>1</b><h3>提交问题</h3><p>写下企业情况和想问的事项</p></div>
+    <div><b>2</b><h3>园区匹配</h3><p>按问题类型安排对应领域的律师</p></div>
+    <div><b>3</b><h3>答疑或坐诊</h3><p>线上解答，或约在园区当面谈</p></div>
+    <div><b>4</b><h3>跟进反馈</h3><p>复杂事项可转专项服务，由企业自主决定</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>法税小贴士</h2>
+  <p class="lead">企业常踩的几个点</p>
+  <div class="tips">
+    <div class="tip"><h3>竞业限制最长两年，补偿要按月给</h3><p>《中华人民共和国劳动合同法》第二十四条规定，竞业限制期限不得超过二年；第二十三条要求在竞业限制期限内按月给予劳动者经济补偿。</p></div>
+    <div class="tip"><h3>认缴出资，五年内要缴足</h3><p>《中华人民共和国公司法》（2023 年修订，2024 年 7 月 1 日起施行）第四十七条规定，有限责任公司股东认缴的出资额，应自公司成立之日起五年内缴足。</p></div>
+    <div class="tip"><h3>股权激励，先把退出规则写清楚</h3><p>员工离职、退休或违约时股权怎么处理，在方案里提前约定，能减少日后的争议。</p></div>
+  </div>
+  <p class="small">以上为一般性提示，具体问题请结合企业情况咨询。</p>
+</section>
+
+<section class="sec w">
+  <h2>常见问题</h2>
+  <div class="faq">
+    <details open><summary>哪些企业可以参加？<i aria-hidden="true">+</i></summary><p>光明科学城园区内的入驻企业，都可以报名活动、提交问题。</p></details>
+    <details><summary>咨询内容会保密吗？<i aria-hidden="true">+</i></summary><p>企业提交的问题和材料只用于安排答疑。律师对执业中知悉的企业信息依法负有保密义务。</p></details>
+    <details><summary>问题比较复杂怎么办？<i aria-hidden="true">+</i></summary><p>答疑后如需出具文件、参与谈判或处理争议，可以转为专项服务，是否委托由企业自主决定。</p></details>
+    <details><summary>需要提前准备材料吗？<i aria-hidden="true">+</i></summary><p>先说清楚企业情况和想问的事项即可。需要看材料时，律师会告诉您准备哪些。</p></details>
+  </div>
+</section>
+
+<footer class="foot ruler" id="contact" style="background-position:left top,left top">
+  <h2 style="margin-top:12px">联系园区</h2>
+  <p class="k">园区企业服务</p>
+  <p class="org">深圳市光明科学城产创融合发展有限公司</p>
+  <div class="kv"><span>对接人</span><span>【待园区填写】</span><span>电话</span><span>【待园区填写】</span><span>服务地点</span><span>【待园区填写】</span></div>
+  <a class="btn pri" href="#ask" style="margin-top:22px">提交我的问题</a>
+  <p class="disc">本页用于介绍园区法税服务内容，不构成针对具体事项的法律意见或税务意见，具体问题以律师了解完整事实后的意见为准。</p>
+</footer>
+</main>
+
+<!-- 提交问题 -->
+<section class="view" id="ask">
+<div class="bar"><a href="#home" aria-label="返回首页"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></a><p>提交我的问题</p><span></span></div>
+<div class="subhero ruler"><h1>把问题告诉园区</h1><p>填好后生成一份咨询单，复制发给园区企业服务对接人，园区会按问题类型安排律师线上答疑或园区坐诊。</p></div>
+<div class="form" id="askForm">
+  <div><p class="lab">问题类型<small>可多选</small></p>
+    <div class="chips" id="types">
+      <button type="button" class="chip" aria-pressed="true">股权</button><button type="button" class="chip" aria-pressed="false">人才与技术</button><button type="button" class="chip" aria-pressed="false">出海与知产</button><button type="button" class="chip" aria-pressed="false">投融资</button><button type="button" class="chip" aria-pressed="false">财税合规</button><button type="button" class="chip" aria-pressed="false">其他</button>
+    </div></div>
+  <div><p class="lab">希望的方式</p>
+    <div class="chips" id="modes"><button type="button" class="chip" aria-pressed="false">线上答疑</button><button type="button" class="chip" aria-pressed="false">园区坐诊</button><button type="button" class="chip" aria-pressed="true">都可以</button></div></div>
+  <label class="f">企业名称<input id="a_co" type="text" placeholder="请填写营业执照上的名称" autocomplete="organization"></label>
+  <div class="two"><label class="f">联系人<input id="a_name" type="text" placeholder="姓名" autocomplete="name"></label><label class="f">手机号<input id="a_tel" type="tel" placeholder="便于园区联系" autocomplete="tel"></label></div>
+  <label class="f">问题描述<textarea id="a_desc" rows="5" placeholder="简要说明企业情况和想问的问题。不需要提供合同等敏感材料，律师需要时会告诉您。"></textarea></label>
+  <label class="agree"><input id="a_ok" type="checkbox" checked><span>我知悉以上信息仅用于园区安排法税答疑，不会用于其他用途。</span></label>
+  <button type="button" class="btn pri" id="askBtn">生成咨询单</button>
+  <p class="err" id="askErr" hidden>请至少选择一类问题、填写联系人和手机号，并勾选上方说明。</p>
+</div>
+<div class="done" id="askDone" hidden>
+  <div class="okmark"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h2>咨询单已生成</h2>
+  <p class="msg">请复制下方内容，用微信或短信发给园区对接人。</p>
+  <textarea class="sheet" id="askSheet" readonly aria-label="咨询单内容"></textarea>
+  <div class="two"><button type="button" class="btn pri" id="askCopy">复制咨询单</button><a class="btn line" href="#contact" id="askContact">查看联系方式</a></div>
+  <button type="button" class="btn" id="askAgain" style="width:100%;margin-top:6px;background:transparent;color:var(--muted)">返回修改</button>
+</div>
+</section>
+
+<!-- 活动报名 -->
+<section class="view" id="join">
+<div class="bar"><a href="#home" aria-label="返回首页"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></a><p>活动报名</p><span></span></div>
+<div class="subhero ruler" style="padding-bottom:34px">
+  <p class="status" style="margin:0"><span class="dot"></span>首场 · 筹备中</p>
+  <h1 style="margin-top:8px;font-size:25px">科技企业股权架构<br>与股权激励</h1>
+  <div class="subinfo"><span>时间</span><span>待定，确定后通知</span><span>地点</span><span>园区内活动场地</span><span>形式</span><span>主题分享加现场答疑</span></div>
+</div>
+<div class="sec w" style="padding:22px 20px">
+  <h2 style="font-size:18px">这一场会讲</h2>
+  <div class="list"><div>创始团队的股权怎么分，才不影响后续融资</div><div>股权激励的常见方式，以及员工离职时的退出安排</div><div>持股平台怎么选，不同方式的税务影响有何不同</div></div>
+  <h2 style="font-size:18px;margin-top:20px">适合谁来</h2>
+  <div class="tags" style="margin-top:10px"><span class="tag" style="font-size:13px;padding:4px 10px">准备融资的企业</span><span class="tag" style="font-size:13px;padding:4px 10px">计划做股权激励的企业</span><span class="tag" style="font-size:13px;padding:4px 10px">合伙人股权还没理清的企业</span></div>
+</div>
+<div class="form" id="joinForm">
+  <h2>填写报名信息</h2>
+  <label class="f">企业名称<input id="j_co" type="text" placeholder="请填写营业执照上的名称" autocomplete="organization"></label>
+  <div class="two"><label class="f">姓名<input id="j_name" type="text" autocomplete="name"></label><label class="f">职务<input id="j_title" type="text" placeholder="如创始人、人事负责人"></label></div>
+  <label class="f">手机号<input id="j_tel" type="tel" placeholder="用于通知活动时间地点" autocomplete="tel"></label>
+  <div class="row"><p class="lab" style="font-weight:500;font-size:14px">参加人数</p><div class="stepper"><button type="button" id="dec" aria-label="减少一人">−</button><span id="cnt">1</span><button type="button" id="inc" aria-label="增加一人">+</button></div></div>
+  <label class="f">想提前提的问题<small style="font-weight:400;color:var(--muted);font-size:13px">选填，讲者会在现场优先回应</small><textarea id="j_q" rows="3"></textarea></label>
+  <button type="button" class="btn pri" id="joinBtn">生成报名信息</button>
+  <p class="err" id="joinErr" hidden>请填写姓名和手机号。</p>
+  <p class="small" style="text-align:center;margin-top:-6px">报名信息仅用于本次活动的通知与签到</p>
+</div>
+<div class="done" id="joinDone" hidden>
+  <div class="okmark"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h2>报名信息已生成</h2>
+  <p class="msg">请复制下方内容，发给园区企业服务对接人完成预约。活动时间和地点确定后，园区会通知您。</p>
+  <textarea class="sheet" id="joinSheet" readonly aria-label="报名信息内容" style="height:160px"></textarea>
+  <div class="two"><button type="button" class="btn pri" id="joinCopy">复制报名信息</button><a class="btn line" href="#contact">查看联系方式</a></div>
+  <button type="button" class="btn" id="joinAgain" style="width:100%;margin-top:6px;background:transparent;color:var(--muted)">返回修改</button>
+</div>
+</section>
+
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  function show(id){
+    var views=document.querySelectorAll('.view');
+    for(var i=0;i<views.length;i++){views[i].className=views[i].id===id?'view on':'view';}
+  }
+  function route(){
+    var h=(location.hash||'#home').slice(1);
+    if(h==='ask'||h==='join'){show(h);window.scrollTo(0,0);}
+    else{show('home');var t=$(h);if(t&&h!=='home'){t.scrollIntoView();}else{window.scrollTo(0,0);}}
+  }
+  window.addEventListener('hashchange',route);route();
+
+  function toast(m){var t=$('toast');t.textContent=m;t.className='toast on';clearTimeout(window.__t);window.__t=setTimeout(function(){t.className='toast';},1800);}
+  window.copySheet=function(id){
+    var el=$(id);
+    function fb(){try{el.focus();el.select();el.setSelectionRange(0,99999);var ok=document.execCommand('copy');toast(ok?'已复制':'请长按文本框手动复制');}catch(e){toast('请长按文本框手动复制');}}
+    try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(el.value).then(function(){toast('已复制');},fb);}else{fb();}}catch(e){fb();}
+  };
+  function v(id){return ($(id).value||'').replace(/^\s+|\s+$/g,'');}
+
+  // chips
+  function bindChips(boxId,single){
+    var bs=$(boxId).querySelectorAll('.chip');
+    for(var i=0;i<bs.length;i++){bs[i].addEventListener('click',function(){
+      if(single){for(var j=0;j<bs.length;j++){bs[j].setAttribute('aria-pressed','false');}this.setAttribute('aria-pressed','true');}
+      else{this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')==='true'?'false':'true');}
+      $('askErr').hidden=true;
+    });}
+  }
+  function picked(boxId){var r=[],bs=$(boxId).querySelectorAll('.chip[aria-pressed="true"]');for(var i=0;i<bs.length;i++){r.push(bs[i].textContent);}return r;}
+  bindChips('types',false);bindChips('modes',true);
+
+  window.makeAsk=function(){
+    var t=picked('types');
+    if(!t.length||!v('a_name')||!v('a_tel')||!$('a_ok').checked){$('askErr').hidden=false;return;}
+    $('askErr').hidden=true;
+    $('askSheet').value='【园区法税咨询】\n问题类型：'+t.join('、')+'\n希望方式：'+(picked('modes')[0]||'都可以')+'\n企业名称：'+(v('a_co')||'未填写')+'\n联系人：'+v('a_name')+'\n手机号：'+v('a_tel')+'\n问题描述：'+(v('a_desc')||'未填写');
+    $('askForm').hidden=true;$('askDone').hidden=false;window.scrollTo(0,0);
+  };
+  $('askBtn').addEventListener('click',window.makeAsk);
+  $('askCopy').addEventListener('click',function(){window.copySheet('askSheet');});
+  $('askAgain').addEventListener('click',function(){$('askDone').hidden=true;$('askForm').hidden=false;});
+
+  var n=1;
+  $('dec').addEventListener('click',function(){n=Math.max(1,n-1);$('cnt').textContent=n;});
+  $('inc').addEventListener('click',function(){n=Math.min(5,n+1);$('cnt').textContent=n;});
+  window.makeJoin=function(){
+    if(!v('j_name')||!v('j_tel')){$('joinErr').hidden=false;return;}
+    $('joinErr').hidden=true;
+    $('joinSheet').value='【活动报名】科技企业股权架构与股权激励\n企业名称：'+(v('j_co')||'未填写')+'\n姓名：'+v('j_name')+(v('j_title')?'（'+v('j_title')+'）':'')+'\n手机号：'+v('j_tel')+'\n参加人数：'+n+' 人'+(v('j_q')?'\n想提前提的问题：'+v('j_q'):'');
+    $('joinForm').hidden=true;$('joinDone').hidden=false;window.scrollTo(0,0);
+  };
+  $('joinBtn').addEventListener('click',window.makeJoin);
+  $('joinCopy').addEventListener('click',function(){window.copySheet('joinSheet');});
+  $('joinAgain').addEventListener('click',function(){$('joinDone').hidden=true;$('joinForm').hidden=false;});
+
+  window.addEventListener('beforeprint',function(){var d=document.querySelectorAll('details');for(var i=0;i<d.length;i++){d[i].open=true;}});
+})();
+</script>
+</body>
+</html>
